@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "localStorage": {
+    "__kla": {"tech": "Klaviyo", "categories": ["Marketing automation", "Email"]},
+    "klaviyo": {"tech": "Klaviyo", "categories": ["Marketing automation", "Email"]},
+    "_klav": {"tech": "Klaviyo", "categories": ["Marketing automation", "Email"]},
+    "optimizely": {"tech": "Optimizely", "categories": ["A/B Testing", "Personalization"]},
+    "_hjSession": {"tech": "Hotjar", "categories": ["Analytics"]},
+    "_hjClosed": {"tech": "Hotjar", "categories": ["Analytics"]},
+    "_seg_": {"tech": "Segment", "categories": ["Analytics"]},
+    "ajs_": {"tech": "Segment", "categories": ["Analytics"]},
+    "_shopify": {"tech": "Shopify", "categories": ["Ecommerce"]},
+    "intercom-": {"tech": "Intercom", "categories": ["Live chat"]},
+    "_ga_": {"tech": "Google Analytics", "categories": ["Analytics"]},
+    "_gcl_": {"tech": "Google Ads", "categories": ["Advertising"]},
+    "drift-": {"tech": "Drift", "categories": ["Live chat", "Marketing automation"]},
+    "_fbp": {"tech": "Meta Pixel", "categories": ["Advertising"]},
+    "amplitude_": {"tech": "Amplitude", "categories": ["Analytics"]}
+  },
+  "css": {
+    "--tw-": {"tech": "Tailwind CSS", "categories": ["UI frameworks"]},
+    "--bs-": {"tech": "Bootstrap", "categories": ["UI frameworks"]},
+    "--wp--preset--": {"tech": "WordPress", "categories": ["CMS"]},
+    "--wp--custom--": {"tech": "WordPress", "categories": ["CMS"]},
+    "--chakra-": {"tech": "Chakra UI", "categories": ["UI frameworks"]},
+    "--mantine-": {"tech": "Mantine", "categories": ["UI frameworks"]}
+  },
+  "dom": {
+    "yotpo": {"tech": "Yotpo", "categories": ["Reviews"]},
+    "judgeme": {"tech": "Judge.me", "categories": ["Reviews"]},
+    "bazaarvoice": {"tech": "Bazaarvoice", "categories": ["Reviews"]},
+    "stamped": {"tech": "Stamped.io", "categories": ["Reviews"]},
+    "trustpilot": {"tech": "Trustpilot", "categories": ["Reviews"]},
+    "powerreviews": {"tech": "PowerReviews", "categories": ["Reviews"]}
+  },
+  "serviceWorker": {
+    "OneSignalSDKWorker": {"tech": "OneSignal", "categories": ["Browser notifications"]},
+    "pushowl": {"tech": "PushOwl", "categories": ["Browser notifications"]},
+    "firebase-messaging-sw": {"tech": "Firebase Cloud Messaging", "categories": ["Browser notifications"]}
+  },
+  "jsGlobals": {
+    "__APOLLO_STATE__": {"tech": "Apollo Client", "categories": ["JavaScript frameworks"]},
+    "__PRELOADED_STATE__": {"tech": "Redux", "categories": ["JavaScript frameworks"]},
+    "__GATSBY": {"tech": "Gatsby", "categories": ["Static site generators", "JavaScript frameworks"]},
+    "Shopify.theme": {"tech": "Shopify Theme", "categories": ["Ecommerce"]},
+    "Adyen": {"tech": "Adyen", "categories": ["Payment processors"]}
+  }
+}
